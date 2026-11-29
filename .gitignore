@@ -1,1 +1,4 @@
 .DS_Store
+
+# ChatGPT依頼用の添付の写し（正本は _reference/ と各月のフォルダ）。依頼文 PROMPTS.md だけ残す
+*/_chatgpt/*/

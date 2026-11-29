@@ -16,6 +16,8 @@
 | `pose-10-look-back-over-shoulder-unsplash.jpg` | 歩きながら肩越しに振り返る、髪とコートが動く（Unsplash https://unsplash.com/photos/2MeR7oeudlE 、顔はモザイク処理済み、2026-10-31 Claude取得） | 10 |
 | `pose-11-walking-in-wind-unsplash.jpg` | 風の中を大股で歩く横〜斜め後ろのアングル（Unsplash https://unsplash.com/photos/vzfk2QjP4l0 、同上） | 11 |
 | `pose-12-crouching-arms-on-knee-unsplash.jpg` | しゃがんで膝の上で腕を重ね、低めのアングルから見据える（Unsplash https://unsplash.com/photos/IDC7g-ccgv0 、同上） | 12 |
+| `pose-14-walking-hot-drink-scarf-unsplash.jpg` | テイクアウトのホットドリンクを胸の高さで持って歩く・マフラーを首に巻く（Unsplash https://unsplash.com/photos/Tp470j7BXIM 、顔はモザイク処理済み、2026-11-29 Claude取得。手袋・2個持ちはまねしない） | 14 |
+| `pose-14b-scarf-wrapped-neck-unsplash.jpg` | マフラーを首に1周巻いて両端を前に垂らす巻き方の参考（Unsplash https://unsplash.com/photos/_rF2qw7sUAQ 、同上） | 14 |
 
 **ポーズ参考の使い方（2026-10-31）**：実在人物の写真は、顔をモザイク処理してから添付する（顔立ちが生成画像に混ざるのを防ぐため）。顔の正本は`_reference/ref-A〜D`の4枚を切り抜かずにそのまま添付する。
 

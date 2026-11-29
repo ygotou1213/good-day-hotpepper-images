@@ -26,3 +26,16 @@
 
 `old/hand-set-05_cup_handle-unselected.png`は不採用（右手の指がすべて持ち手に巻き付き、以前「作り物感」の
 原因になった持ち方に近いため）。手本として添付しない。
+
+## 動作の実写参考（2026-11-29新設）
+
+手の**形**の正本（上の表）とは別に、手が**何をしているか**の手本として、同じ動作・近い画角の実写写真を必ず添付する
+（設計書「①③の手のポーズを自然にする」）。顔が写るものはモザイク処理済み。新しく見つけたら1行足す。
+
+| 動作 | ファイル | 画角 |
+|---|---|---|
+| テイクアウトのカップを胸の高さで持って歩く | `../pose-references/pose-14-walking-hot-drink-scarf-unsplash.jpg` | 横から・腰上 |
+| テーブルのリースに両手を添える | `../subvisual-references/subvisual-05-cream-knit-hands-on-wreath-unsplash.jpg` | 正面・胸元から下 |
+| リースに小枝・実を指先で差し込む | `../subvisual-references/subvisual-06-hands-tucking-into-wreath-unsplash.jpg` | 斜め前・胸元から下 |
+| 両手でマグの胴体を包む | `../subvisual-references/subvisual-02-knit-mug-torso-orange-unsplash.jpg`・`subvisual-03` | 正面・首元〜腰 |
+| 胸の前でコートのボタンを留める | `../pose-references/pose-07-buttoning-coat-looking-down-unsplash.jpg` | 正面・上半身 |
