@@ -2,3 +2,8 @@
 
 # ChatGPT依頼用の添付の写し（正本は _reference/ と各月のフォルダ）。依頼文 PROMPTS.md だけ残す
 */_chatgpt/*/
+
+# 本物のデータの写し（バックアップ・書き出し）は Git に入れない（agent-ops law/LAW.md 4 守りの場所④）
+backups/
+exports/
+backup_*
