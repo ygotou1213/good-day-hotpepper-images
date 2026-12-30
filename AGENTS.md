@@ -14,5 +14,6 @@ AI 向けの設定の正本。各AIのファイルからはこれを読み込む
 
 ## 試験・品質・してはならないこと
 - `/Users/yug/agent-ops/library/reference/ai-coding-rules.md` による
+- `tools/gate.py`・`tools/checks.json` の判定（前月との違い・確認の項目）を、AI が緩めない。指摘が増えた時に足すのはよい（変え方は `tools/gate.py` の冒頭）
 - `tools/composite_check.py` の合格の基準（明るさ・くっきり）は、ユーザーの目視の判断から決めた値。AI が変えない（変える時は理由を書いてユーザーに聞く）
 - `.env*`・認証情報（Codex の認証のファイルを含む）を読まない・commit しない

@@ -1,0 +1,25 @@
+{
+ "_note": "gate.py を作る前の月。比べるための記録（画像を見て書いた。2026-12-30）",
+ "hero": {
+  "side": "右",
+  "distance": "胸上",
+  "face": "左斜め",
+  "gaze": "遠く",
+  "place": "屋外の自然",
+  "light": "昼の日差し",
+  "garment": "ブラウス",
+  "action": "紅葉の枝を持つ",
+  "color": "テラコッタ",
+  "action_kind": "持つ"
+ },
+ "sub": {
+  "motif": "秋の夜",
+  "hero_object": "かぼちゃとろうそく",
+  "strong_color": "プラム",
+  "action": "布の上に手を置く",
+  "place": "暗い部屋",
+  "side": "右",
+  "action_kind": "触れる"
+ },
+ "coupons": {}
+}

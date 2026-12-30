@@ -13,3 +13,6 @@ _reference/
 
 # Python の生成物
 __pycache__/
+
+# 見比べ用の一覧（基準写真を含む。手元だけ）
+_review/

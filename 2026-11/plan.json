@@ -1,0 +1,194 @@
+{
+ "_note": "gate.py を作る前の月。比べるための記録（画像を見て書いた。2026-12-30）",
+ "hero": {
+  "side": "右",
+  "distance": "腰上",
+  "face": "左斜め",
+  "gaze": "カメラ",
+  "place": "屋外の街",
+  "light": "曇り",
+  "garment": "コート",
+  "action": "歩きながら振り返る",
+  "color": "キャメル",
+  "action_kind": "手を使わない動き"
+ },
+ "sub": {
+  "motif": "暖炉の季節",
+  "hero_object": "マグ",
+  "strong_color": "ワイン",
+  "action": "マグを包む",
+  "place": "明るい部屋",
+  "side": "右",
+  "action_kind": "持つ"
+ },
+ "coupons": {
+  "01": {
+   "surface": "布",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "ろうそくの低い光",
+   "props": "編み物とベリー"
+  },
+  "02": {
+   "surface": "布",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "ろうそくの低い光",
+   "props": "ろうそく"
+  },
+  "03": {
+   "surface": "石",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "ろうそくの光",
+   "props": "リボンとベリー"
+  },
+  "04": {
+   "surface": "石",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "ろうそくの光",
+   "props": "金の額とベリー"
+  },
+  "05": {
+   "surface": "陶器・タイル",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "木漏れ日",
+   "props": "落ち葉"
+  },
+  "06": {
+   "surface": "ニット・毛",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "干しオレンジ"
+  },
+  "07": {
+   "surface": "木",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "ろうそくの光",
+   "props": "リボン"
+  },
+  "08": {
+   "surface": "ニット・毛",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "曇り光",
+   "props": "ワインのリボン"
+  },
+  "09": {
+   "surface": "陶器・タイル",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "木漏れ日",
+   "props": "落ち葉"
+  },
+  "10": {
+   "surface": "陶器・タイル",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "斜めの日差し",
+   "props": "落ち葉"
+  },
+  "11": {
+   "surface": "陶器・タイル",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "木漏れ日",
+   "props": "落ち葉"
+  },
+  "12": {
+   "surface": "ニット・毛",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "松ぼっくりとシナモン"
+  },
+  "13": {
+   "surface": "布",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "ろうそくの光",
+   "props": "バラとバスソルト"
+  },
+  "14": {
+   "surface": "木",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "柔らかい日差し",
+   "props": "タオルとブラシ"
+  },
+  "15": {
+   "surface": "布",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "曇り光",
+   "props": "クリームの容器"
+  },
+  "16": {
+   "surface": "石",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "曇り光",
+   "props": "ケア用品"
+  },
+  "17": {
+   "surface": "ニット・毛",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "ティーカップ"
+  },
+  "18": {
+   "surface": "ニット・毛",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "マシュマロ"
+  },
+  "19": {
+   "surface": "ニット・毛",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "毛糸"
+  },
+  "20": {
+   "surface": "漆喰",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "アーチ型の影",
+   "props": "なし"
+  },
+  "21": {
+   "surface": "布",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "マシュマロ"
+  },
+  "22": {
+   "surface": "漆喰",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "光の帯",
+   "props": "なし"
+  },
+  "23": {
+   "surface": "漆喰",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "光の帯",
+   "props": "なし"
+  },
+  "24": {
+   "surface": "布",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "なし"
+  }
+ }
+}

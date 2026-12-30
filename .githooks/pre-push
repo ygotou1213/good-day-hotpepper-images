@@ -1,11 +1,13 @@
 #!/bin/sh
 # push の前の機械の確かめ（2026-12-25。agent-ops library/reference/ai-coding-rules.md 4）。--no-verify で飛ばさない。
-# 1) tools の文法と試験 2) 参考画像の置き場（_reference/）を送らない 3) 送る commit の足した行に鍵らしい文字が無いか（gitleaks があれば併せて使う）
+# 1) tools の文法と試験、毎月の関所（tools/gate.py publish。企画と確認が済んでいない月の画像を載せない） 2) 参考画像の置き場（_reference/）を送らない 3) 送る commit の足した行に鍵らしい文字が無いか（gitleaks があれば併せて使う）
 set -eu
 ROOT=$(git rev-parse --show-toplevel)
 
 echo "[pre-push] tools: compile / test"
 ( cd "$ROOT" && python3 -m py_compile tools/*.py && python3 -m unittest discover -s tests -q )
+echo "[pre-push] monthly gate"
+( cd "$ROOT" && python3 tools/gate.py publish )
 if git ls-files "$ROOT" | grep -q "^_reference/"; then echo "[pre-push] _reference/ が Git に入っています。push を止めました。"; exit 1; fi
 
 echo "[pre-push] secret scan"

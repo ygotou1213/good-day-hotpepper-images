@@ -1,0 +1,25 @@
+{
+ "_note": "gate.py を作る前の月。比べるための記録（画像を見て書いた。2026-12-30）",
+ "hero": {
+  "side": "右",
+  "distance": "胸上",
+  "face": "右斜め",
+  "gaze": "カメラ",
+  "place": "水辺",
+  "light": "昼の日差し",
+  "garment": "ワンピース",
+  "action": "あごに手を添える",
+  "color": "コーラル",
+  "action_kind": "触れる"
+ },
+ "sub": {
+  "motif": "ビーチ",
+  "hero_object": "素足",
+  "strong_color": "ターコイズ",
+  "action": "砂に足を置く",
+  "place": "水辺",
+  "side": "左",
+  "action_kind": "手を使わない動き"
+ },
+ "coupons": {}
+}

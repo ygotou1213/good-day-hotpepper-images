@@ -1,0 +1,194 @@
+{
+ "_note": "gate.py を作る前の月。比べるための記録（画像を見て書いた。2026-12-30）",
+ "hero": {
+  "side": "右",
+  "distance": "腰上",
+  "face": "左斜め",
+  "gaze": "遠く",
+  "place": "屋外の自然",
+  "light": "曇り",
+  "garment": "コート",
+  "action": "コートのボタンを留める",
+  "color": "アイスブルー",
+  "action_kind": "留める"
+ },
+ "sub": {
+  "motif": "松竹梅と水引",
+  "hero_object": "紅梅の花瓶",
+  "strong_color": "紺と紅",
+  "action": "枝を花瓶に挿す",
+  "place": "暗い部屋",
+  "side": "右",
+  "action_kind": "持つ"
+ },
+ "coupons": {
+  "01": {
+   "surface": "水・氷",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "冷たい日差し",
+   "props": "霜"
+  },
+  "02": {
+   "surface": "ガラス・鏡",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "明るい光",
+   "props": "プリズム"
+  },
+  "03": {
+   "surface": "漆・塗り板",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "左上の光",
+   "props": "雪の結晶"
+  },
+  "04": {
+   "surface": "漆・塗り板",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "窓の映り込み",
+   "props": "水引と金箔"
+  },
+  "05": {
+   "surface": "石",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "白砂と雪"
+  },
+  "06": {
+   "surface": "布",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "斜光",
+   "props": "水引と梅"
+  },
+  "07": {
+   "surface": "紙",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "水引"
+  },
+  "08": {
+   "surface": "ガラス・鏡",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "曇り光",
+   "props": "なし"
+  },
+  "09": {
+   "surface": "石",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "低い冷たい光",
+   "props": "雪"
+  },
+  "10": {
+   "surface": "布",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "梅の織り柄"
+  },
+  "11": {
+   "surface": "金属・箔",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "むらのある照り",
+   "props": "松の絵"
+  },
+  "12": {
+   "surface": "石",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "明るい光",
+   "props": "水引と金箔"
+  },
+  "13": {
+   "surface": "陶器・タイル",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "日差し",
+   "props": "柚子と湯"
+  },
+  "14": {
+   "surface": "石",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "暗い光と湯気",
+   "props": "塩"
+  },
+  "15": {
+   "surface": "陶器・タイル",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "均一な光",
+   "props": "なし"
+  },
+  "16": {
+   "surface": "木",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "均一な光",
+   "props": "なし"
+  },
+  "17": {
+   "surface": "漆喰",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "アーチ型の影",
+   "props": "スノードーム"
+  },
+  "18": {
+   "surface": "畳・かご",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "暖かい室内光",
+   "props": "みかんのかご"
+  },
+  "19": {
+   "surface": "ニット・毛",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "明るい光",
+   "props": "雪の編み柄"
+  },
+  "20": {
+   "surface": "布",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "横の光",
+   "props": "雪の刺し子"
+  },
+  "21": {
+   "surface": "陶器・タイル",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "均一な光",
+   "props": "和菓子"
+  },
+  "22": {
+   "surface": "無地",
+   "angle": "低い位置",
+   "framing": "中央",
+   "light": "斜めの光",
+   "props": "なし"
+  },
+  "23": {
+   "surface": "無地",
+   "angle": "低い位置",
+   "framing": "中央",
+   "light": "斜めの光",
+   "props": "なし"
+  },
+  "24": {
+   "surface": "紙",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "低い横の光",
+   "props": "青海波の型押し"
+  }
+ }
+}

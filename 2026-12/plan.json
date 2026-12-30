@@ -1,0 +1,194 @@
+{
+ "_note": "gate.py を作る前の月。比べるための記録（画像を見て書いた。2026-12-30）",
+ "hero": {
+  "side": "右",
+  "distance": "膝上",
+  "face": "左斜め",
+  "gaze": "遠く",
+  "place": "屋外の街",
+  "light": "夜の灯り",
+  "garment": "コート",
+  "action": "飲み物を持って歩く",
+  "color": "アイボリーと赤",
+  "action_kind": "持つ"
+ },
+ "sub": {
+  "motif": "クリスマス",
+  "hero_object": "リース",
+  "strong_color": "緑",
+  "action": "小枝を差し込む",
+  "place": "窓辺",
+  "side": "左",
+  "action_kind": "触れる"
+ },
+ "coupons": {
+  "01": {
+   "surface": "ガラス・鏡",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "窓格子の影",
+   "props": "なし"
+  },
+  "02": {
+   "surface": "金属・箔",
+   "angle": "低い位置",
+   "framing": "中央",
+   "light": "玉ボケ",
+   "props": "なし"
+  },
+  "03": {
+   "surface": "布",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "柔らかい光",
+   "props": "花びらと金のリボン"
+  },
+  "04": {
+   "surface": "布",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "柔らかい光",
+   "props": "花と金のリボン"
+  },
+  "05": {
+   "surface": "植物",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "白い紙と松ぼっくり"
+  },
+  "06": {
+   "surface": "箱",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "玉ボケ",
+   "props": "松の枝"
+  },
+  "07": {
+   "surface": "箱",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "玉ボケ",
+   "props": "松の枝"
+  },
+  "08": {
+   "surface": "ガラス・鏡",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "朝日の長い影",
+   "props": "星"
+  },
+  "09": {
+   "surface": "植物",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "暗い夕方の光",
+   "props": "オーナメント"
+  },
+  "10": {
+   "surface": "植物",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "なし"
+  },
+  "11": {
+   "surface": "植物",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "干しオレンジ"
+  },
+  "12": {
+   "surface": "箱",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "暗い光",
+   "props": "松の枝"
+  },
+  "13": {
+   "surface": "木",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "窓の左光",
+   "props": "琥珀の瓶と葉"
+  },
+  "14": {
+   "surface": "木",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "右の光",
+   "props": "スポイト瓶とガーゼ"
+  },
+  "15": {
+   "surface": "布",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "十字の窓影",
+   "props": "なし"
+  },
+  "16": {
+   "surface": "布",
+   "angle": "斜め",
+   "framing": "中央",
+   "light": "ブラインドの筋",
+   "props": "なし"
+  },
+  "17": {
+   "surface": "ニット・毛",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "明るい光",
+   "props": "ベル"
+  },
+  "18": {
+   "surface": "紙",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "斜光",
+   "props": "クッキー型"
+  },
+  "19": {
+   "surface": "砂・雪",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "松の枝"
+  },
+  "20": {
+   "surface": "砂・雪",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "低い斜光",
+   "props": "巻貝"
+  },
+  "21": {
+   "surface": "布",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "自然光",
+   "props": "雪の飾り"
+  },
+  "22": {
+   "surface": "無地",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "均一な光",
+   "props": "なし"
+  },
+  "23": {
+   "surface": "無地",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "均一な光",
+   "props": "なし"
+  },
+  "24": {
+   "surface": "ガラス・鏡",
+   "angle": "真上",
+   "framing": "中央",
+   "light": "アーチ型の影",
+   "props": "なし"
+  }
+ }
+}
